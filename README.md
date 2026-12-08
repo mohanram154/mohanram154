@@ -19,9 +19,9 @@
   <a href="https://www.linkedin.com/in/mohanram154/">
     <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=EF93C4" alt="LinkedIn">
   </a>
-  <a href="https://www.instagram.com/_mohann_7?stkn=MXR3Y3lxZDl5M3Br">
-    <img src="https://www.instagram.com/_mohann_7?cnvx=MW5wb2F5YmdjamwweA==" alt="Instagram">
-  </a>
+ <a href="https://www.instagram.com/_mohann_7/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
 </p>
 
 <p>
